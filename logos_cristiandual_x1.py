@@ -948,4 +948,4 @@ GCTAGCTAGCTAGCTAGCTAGCTAGCTAGCTAGCTAG"""
     print("-" * 70)
     benchmark_results = engine.run_comprehensive_benchmark()
     print(f"TOTAL TESTS: {benchmark_results['summary']['total_tests']}")
-    print(f"AVG PROCESSI
+    print(f"AVG PROCESSING COMPLETE")
